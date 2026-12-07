@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop | The Group NX</title>
+<meta name="description" content="The Group NX is a multi-brand fashion house. Shop every label in one store, or stock them through our wholesale programme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Jost:wght@300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="components.css?v=13">
+<link rel="stylesheet" href="shop.css?v=13">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Utility bar -->
+<div class="utility">
+  <div class="utility__inner">
+    <p class="utility__note">Complimentary shipping on store orders above ₹1,499</p>
+    <nav class="utility__links" aria-label="Quick links">
+      <a href="#">Store locator</a>
+      <a href="#">Track order</a>
+      <a href="catalogue.html">Wholesale orders</a>
+    </nav>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a class="header__logo" href="retail.html" aria-label="The Group NX store home">
+      <img src="assets/logos/NX-2-no-bg.png" alt="NX Always Further">
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="shop.html?sort=new">New in</a>
+      <a href="shop.html">Shop all</a>
+      <a href="#trends">Trends</a>
+      <a href="#brands">Brands</a>
+      <a href="wholesale.html">Wholesale</a>
+    </nav>
+    <div class="header__tools">
+      <div class="switch" role="group" aria-label="Shopping as">
+        <a class="switch__opt is-on" href="retail.html">Shop</a>
+        <a class="switch__opt" href="wholesale.html">Business</a>
+      </div>
+      <button class="icon-btn" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
+      <a class="icon-btn" href="#" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.3-6 8-6s6.8 2 8 6"/></svg></a>
+      <a class="icon-btn bag" href="#" aria-label="Bag, 0 items"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="bag__count">0</span></a>
+      <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h12"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <nav aria-label="Mobile">
+    <a href="shop.html?sort=new">New in</a>
+    <a href="shop.html">Shop all</a>
+    <a href="#trends">Trends</a>
+    <a href="#brands">Brands</a>
+    <a href="wholesale.html">Wholesale</a>
+  </nav>
+  <div class="drawer__ctas">
+    <a class="btn btn--yellow" href="shop.html">Shop the catalogue</a>
+    <a class="btn btn--ghost-light" href="wholesale.html">Wholesale orders</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO: retail carousel ============ -->
+<section class="hero hero--single " id="hero" aria-label="New season" data-carousel data-interval="6500">
+  <div class="hero__panel hero__panel--retail">
+    <div class="hero__slide" data-slide>
+      <img class="hero__img is-mirror" src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=2000&q=80&auto=format&fit=crop" alt="Woman in a long coat on a city street">
+      <div class="hero__copy">
+        <p class="hero__kicker">New season, every label</p>
+        <h1 class="hero__title"><span>Shop</span><span>the house</span></h1>
+        <p class="hero__text">Shirting, denim, knitwear and graphic tees from every brand in the group, delivered to your door.</p>
+        <div class="hero__ctas">
+        <a class="btn btn--yellow" href="shop.html?sort=new">Shop new in</a>
+        <a class="btn btn--ghost-light" href="#brands">Explore the brands</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__slide" data-slide>
+      <img class="hero__img" src="https://images.unsplash.com/photo-1604176354204-9268737828e4?w=2000&q=80&auto=format&fit=crop" alt="A stack of folded jeans in several washes">
+      <div class="hero__copy">
+        <p class="hero__kicker">Trend edit</p>
+        <h2 class="hero__title"><span>Washed</span><span>denim</span></h2>
+        <p class="hero__text">Light to dark washes in straight and relaxed cuts, made to fade the right way.</p>
+        <div class="hero__ctas">
+        <a class="btn btn--yellow" href="shop.html?trend=denim">Shop the denim edit</a>
+        <a class="btn btn--ghost-light" href="#trends">See every trend</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__slide" data-slide>
+      <img class="hero__img" src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=2000&q=80&auto=format&fit=crop" alt="Man in a tailored blue check suit">
+      <div class="hero__copy">
+        <p class="hero__kicker">Trend edit</p>
+        <h2 class="hero__title"><span>Soft</span><span>tailoring</span></h2>
+        <p class="hero__text">Blazers and trousers cut to work without a tie, from the office to the weekend.</p>
+        <div class="hero__ctas">
+        <a class="btn btn--yellow" href="shop.html?trend=tailoring">Shop soft tailoring</a>
+        <a class="btn btn--ghost-light" href="#trends">See every trend</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__slide" data-slide>
+      <img class="hero__img" src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=2000&q=80&auto=format&fit=crop" alt="A rust satin bomber jacket held on a hanger">
+      <div class="hero__copy">
+        <p class="hero__kicker">Trend edit</p>
+        <h2 class="hero__title"><span>Earth</span><span>tones</span></h2>
+        <p class="hero__text">Rust, olive, khaki and mocha for the cooler months.</p>
+        <div class="hero__ctas">
+        <a class="btn btn--yellow" href="shop.html?trend=earth">Shop earth tones</a>
+        <a class="btn btn--ghost-light" href="shop.html">Shop all styles</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="hero__trade" href="wholesale.html">
+    <span>Buying for your store?</span>
+    <b>Go to wholesale orders</b>
+  </a>
+
+  <div class="hero__foot">
+    <p>The Group NX <em>Always Further</em></p>
+    <div data-carousel-controls></div>
+  </div>
+</section>
+
+<!-- ============ Logo marquee ============ -->
+<section class="marquee" aria-label="Our brands">
+  <div class="marquee__track">
+    <div class="marquee__set">
+      <img src="assets/logos/Lee-Morgan.png" alt="Lee Morgan">
+      <img src="assets/logos/Jeff-Collins.png" alt="Jeff Collins">
+      <img src="assets/logos/elitov.png" alt="Elitov">
+      <img src="assets/logos/Country-morgan.png" alt="Country Morgan" class="tall">
+      <img src="assets/logos/zaqoor.png" alt="Zacoor">
+      <img src="assets/logos/Graphcore.png" alt="Graphcore" class="tall">
+      <img src="assets/logos/Oryx.png" alt="NX Oryx" class="tall">
+    </div>
+    <div class="marquee__set" aria-hidden="true">
+      <img src="assets/logos/Lee-Morgan.png" alt="">
+      <img src="assets/logos/Jeff-Collins.png" alt="">
+      <img src="assets/logos/elitov.png" alt="">
+      <img src="assets/logos/Country-morgan.png" alt="" class="tall">
+      <img src="assets/logos/zaqoor.png" alt="">
+      <img src="assets/logos/Graphcore.png" alt="" class="tall">
+      <img src="assets/logos/Oryx.png" alt="" class="tall">
+    </div>
+  </div>
+</section>
+
+<!-- ============ Latest trends ============ -->
+<section class="trends" id="trends">
+  <div class="wrap sec-head">
+    <div>
+      <h2 class="display display--sm">Trending this season</h2>
+      <p class="lede">The edits our customers are reaching for right now. Each one opens in the catalogue.</p>
+    </div>
+    <a class="link-line" href="shop.html?sort=new">Shop everything new</a>
+  </div>
+  <div class="wrap trends__grid" id="trendGrid"></div>
+</section>
+
+<!-- ============ Collections ============ -->
+<section class="collections" id="collections">
+  <div class="wrap collections__grid">
+    <a class="feature" href="shop.html?sort=new">
+      <img src="https://images.unsplash.com/photo-1516826957135-700dedea698c?w=1400&q=80&auto=format&fit=crop" alt="Man in a pink sweatshirt and washed jeans">
+      <div class="feature__copy">
+        <h2 class="feature__title">The Weekend Edit</h2>
+        <p>Easy sweatshirts, washed denim and relaxed tees, picked from across the house for days off.</p>
+        <span class="btn btn--yellow">Shop the edit</span>
+      </div>
+    </a>
+    <div class="tiles">
+      <a class="tile" href="shop.html?cat=Shirts"><img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=700&q=80&auto=format&fit=crop" alt="White shirt with a slim tie"><span>Shirts &amp; formals</span></a>
+      <a class="tile" href="shop.html?cat=Denim"><img src="https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=700&q=80&auto=format&fit=crop" alt="Denim jeans on hangers"><span>Denim</span></a>
+      <a class="tile" href="shop.html?cat=T-shirts"><img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=700&q=80&auto=format&fit=crop" alt="Black graphic t-shirt on a hanger"><span>Graphic tees</span></a>
+      <a class="tile" href="shop.html?cat=Knitwear"><img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=700&q=80&auto=format&fit=crop" alt="Cream knit top on a hanger"><span>Knitwear</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ New in rail ============ -->
+<section class="rail" id="new">
+  <div class="wrap rail__head">
+    <h2 class="display display--sm">New in this week</h2>
+    <div class="rail__ctrl">
+      <a href="shop.html?sort=new" class="link-line">View all new in</a>
+      <button class="round-btn" data-rail="-1" aria-label="Previous products"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="round-btn" data-rail="1" aria-label="Next products"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+  <div class="rail__track" id="railTrack" tabindex="0" aria-label="New products, scroll horizontally">
+    <!-- rendered by main.js -->
+  </div>
+</section>
+
+<!-- ============ Shop by brand: a live slice of the catalogue ============ -->
+<section class="bshop" id="brands">
+  <div class="wrap sec-head">
+    <div>
+      <h2 class="display display--sm">Shop by brand</h2>
+      <p class="lede">Pick a label to see what it has in the store right now.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="btabs" role="tablist" aria-label="Brands" id="brandTabs"></div>
+    <div class="bshop__intro">
+      <div><h3 id="bshopName"></h3><p id="bshopLine"></p></div>
+      <a class="btn btn--slate" id="bshopAll" href="shop.html">View all</a>
+    </div>
+    <div class="rgrid bshop__grid" id="bshopGrid" role="tabpanel" aria-labelledby="bshopName"></div>
+  </div>
+</section>
+
+<!-- ============ Quality ============ -->
+<section class="quality">
+  <div class="wrap quality__grid">
+    <figure class="quality__img">
+      <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=1400&q=80&auto=format&fit=crop" alt="Close-up of folded cotton fabric">
+    </figure>
+    <div class="quality__copy">
+      <h2 class="display display--sm">Quality in every thread.<br>Confidence in every wear.</h2>
+      <p class="lede">From fabric selection to the last finishing stitch, every detail decides how a garment feels on the tenth wear, not just the first.</p>
+      <dl class="facts">
+        <div><dt>Fabric</dt><dd>Chosen for handfeel and how it holds up wash after wash.</dd></div>
+        <div><dt>Fit</dt><dd>Graded per label, so a Jeff Collins slim and an Elitov regular each fit the way they should.</dd></div>
+        <div><dt>Finish</dt><dd>Seams, buttons and labels checked before anything leaves the floor.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ============ Wholesale ============ -->
+<section class="trade" id="wholesale">
+  <img class="trade__bg" src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=2000&q=80&auto=format&fit=crop" alt="" aria-hidden="true">
+  <div class="wrap trade__grid">
+    <div class="trade__intro">
+      <p class="trade__kicker">The Group NX Wholesale</p>
+      <h2 class="display display--light">Every brand.<br>One order list.</h2>
+      <p class="lede lede--light">For retailers, distributors and boutiques. Pick styles from any of our labels, set pack quantities, and send the whole list to our trade desk on WhatsApp. No account, no portal.</p>
+      <div class="trade__ctas">
+        <a class="btn btn--yellow" href="catalogue.html">Build your order list</a>
+        <a class="btn btn--ghost-light" href="wholesale.html#process">How it works</a>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><span class="steps__n">1</span><div><h3>Pick your styles</h3><p>Browse every label in the wholesale catalogue and choose colours.</p></div></li>
+      <li><span class="steps__n">2</span><div><h3>Set pack quantities</h3><p>Each style ships in a size-ratio pack. Choose how many you need.</p></div></li>
+      <li><span class="steps__n">3</span><div><h3>Send on WhatsApp</h3><p>Your list becomes one ready-to-send message to our trade desk.</p></div></li>
+      <li><span class="steps__n">4</span><div><h3>Confirm with our team</h3><p>We reply with pricing, availability, payment and dispatch dates.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ House / brand showcase ============ -->
+<section class="house" id="house">
+  <div class="wrap house__intro">
+    <h2 class="display">Clothes worth reaching for, long after the season ends.</h2>
+    <p class="lede">Each label has its own look, its own fit and its own customer. They share one cutting table, one set of fabric tests and one team that signs off every batch.</p>
+  </div>
+
+  <div class="collage wrap">
+    <figure class="c c1" data-speed="-0.06"><img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?w=900&q=80&auto=format&fit=crop" alt="Man in a beige outfit seated on a stool"></figure>
+    <figure class="c c2" data-speed="0.05"><img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=900&q=80&auto=format&fit=crop" alt="Man in a tailored blue suit"></figure>
+    <figure class="c c3" data-speed="-0.03"><img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1400&q=80&auto=format&fit=crop" alt="Woman in a denim jacket outside a cathedral"></figure>
+    <figure class="c c4" data-speed="0.07"><img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=900&q=80&auto=format&fit=crop" alt="Man in a black printed t-shirt"></figure>
+    <figure class="c c5" data-speed="-0.05"><img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=900&q=80&auto=format&fit=crop" alt="Folded shirts in several colours"></figure>
+  </div>
+
+  <div class="wrap values">
+    <h3 class="values__title">How we work</h3>
+    <ul class="values__list">
+      <li><h4>Commitment to quality</h4><p>Excellence in every product and every customer experience.</p></li>
+      <li><h4>Continuous innovation</h4><p>New ideas, new trends, and always room to do better.</p></li>
+      <li><h4>Fit first</h4><p>A good fabric in a bad fit is still a bad shirt. Fit is where we start.</p></li>
+      <li><h4>Each label its own</h4><p>Our labels don't share a look. They share a standard.</p></li>
+      <li><h4>Straight answers</h4><p>Stock, prices and dispatch dates, told plainly to customers and partners alike.</p></li>
+      <li><h4>Growing with our partners</h4><p>When a store does well with our sets, we plan its next season together.</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ Brand wall ============ -->
+<section class="wall" aria-label="All brands">
+  <div class="wall__grid" id="brandWall"><!-- rendered by main.js --></div>
+</section>
+
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="footer">
+  <div class="wrap footer__statement">
+    <div class="footer__lead">
+      <p class="footer__kicker">Always Further</p>
+      <p class="footer__line">Fashion keeps moving.<br><em>So do we.</em></p>
+    </div>
+    <nav class="footer__routes" aria-label="Where to next">
+      <a href="retail.html"><span>For you</span><b>Shop the store</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="wholesale.html"><span>For your business</span><b>Buy wholesale</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </nav>
+  </div>
+
+  <div class="wrap footer__grid">
+    <div class="footer__news">
+      <h3>Letters from the house</h3>
+      <p>New collections, early access and the occasional story from the studio. One email a month.</p>
+      <form class="news" onsubmit="event.preventDefault(); this.classList.add('is-done');">
+        <label class="sr" for="email">Email address</label>
+        <input id="email" type="email" placeholder="Your email address" required>
+        <button type="submit">Subscribe</button>
+        <p class="news__ok" role="status">Subscribed. Your first letter arrives next month.</p>
+      </form>
+    </div>
+    <nav class="footer__col" aria-label="Brands">
+      <h4>Brands</h4>
+      <a href="shop.html?brand=0">Lee Morgan</a><a href="shop.html?brand=1">Jeff Collins</a><a href="shop.html?brand=2">Elitov</a><a href="shop.html?brand=3">Country Morgan</a>
+      <a href="shop.html?brand=4">Zacoor</a><a href="shop.html?brand=5">Graphcore</a><a href="shop.html?brand=6">NX Oryx</a>
+    </nav>
+    <nav class="footer__col" aria-label="Shop">
+      <h4>Shop</h4>
+      <a href="shop.html?sort=new">New in</a><a href="shop.html?cat=Shirts">Shirts &amp; formals</a><a href="shop.html?cat=Denim">Denim</a><a href="shop.html?cat=T-shirts">Graphic tees</a><a href="#">Track order</a><a href="#">Returns</a>
+    </nav>
+    <nav class="footer__col" aria-label="Wholesale">
+      <h4>Wholesale</h4>
+      <a href="catalogue.html">Wholesale catalogue</a><a href="wholesale.html#sets">How bulk sets work</a><a href="wholesale.html#process">How ordering works</a><a href="wholesale.html#faq">Partner support</a>
+    </nav>
+    <nav class="footer__col" aria-label="Company">
+      <h4>Company</h4>
+      <a href="#house">About the group</a><a href="#">Careers</a><a href="#">Store locator</a><a href="#">Contact</a>
+    </nav>
+  </div>
+
+  <div class="footer__word" aria-hidden="true">
+    <span>T</span><span>H</span><span>E</span><span class="gap"></span><span>G</span><span>R</span><span>O</span><span>U</span><span>P</span><span class="gap"></span><span class="nx">N</span><span class="nx x">X</span>
+  </div>
+
+  <div class="wrap footer__legal">
+    <p>© 2026 The Group NX. All rights reserved.</p>
+    <div class="footer__social">
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+      <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+      <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a>
+    </div>
+    <nav aria-label="Legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Shipping</a></nav>
+  </div>
+</footer>
+
+<script src="data.js?v=13"></script>
+<script src="shared.js?v=13"></script>
+<script src="carousel.js?v=13"></script>
+<script src="store.js?v=13"></script>
+<script src="main.js?v=13"></script>
+</body>
+</html>

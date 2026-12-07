@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bulk catalogue | NX Always Further</title>
+<meta name="description" content="The NX wholesale catalogue. Choose shades and full size sets, then send your order list to the trade desk on WhatsApp.">
+<meta name="theme-color" content="#0D252B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css?v=2">
+<link rel="stylesheet" href="store.css?v=1">
+<link rel="stylesheet" href="trade.css?v=2">
+</head>
+<body data-page="catalogue">
+<a class="skip" href="#main">Skip to content</a>
+<header data-header></header>
+
+<main id="main">
+
+<section class="chero chero--short" id="hero" data-carousel data-interval="6000" aria-label="Bulk catalogue">
+  <div class="chero__slide" data-label="Bulk catalogue">
+    <div class="chero__bg"><img data-hero-img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?w=2000&q=80&auto=format&fit=crop" alt=""></div>
+    <div class="wrap chero__grid">
+      <div class="chero__copy">
+        <span class="eyebrow" data-hero-kicker>Bulk catalogue</span>
+        <h1 class="chero__title" data-hero-title><span class="thin">Sold by the set.</span><span class="hl">Never by the piece.</span></h1>
+        <p class="lead" data-hero-text>Open any style, choose its shades and how many sets of each. Your order list goes to the trade desk on WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+  <div class="chero__slide" data-label="Shirting">
+    <div class="chero__bg"><img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=2000&q=80&auto=format&fit=crop" alt="" loading="lazy"></div>
+    <div class="wrap chero__grid">
+      <div class="chero__copy">
+        <span class="eyebrow">Category</span>
+        <h2 class="chero__title"><span class="thin">Shirting in</span><span class="hl">every shade.</span></h2>
+        <div class="chero__ctas"><a class="btn" href="catalogue.html?cat=Shirts">View shirts <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+  <div class="chero__slide" data-label="Denim">
+    <div class="chero__bg"><img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=2000&q=80&auto=format&fit=crop" alt="" loading="lazy"></div>
+    <div class="wrap chero__grid">
+      <div class="chero__copy">
+        <span class="eyebrow">Category</span>
+        <h2 class="chero__title"><span class="thin">Denim by</span><span class="hl">the waist run.</span></h2>
+        <div class="chero__ctas"><a class="btn" href="catalogue.html?cat=Denim">View denim <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="light">
+  <div class="toolbar">
+    <div class="wrap toolbar__in">
+      <div class="chips" role="group" aria-label="Category" data-cat></div>
+      <label class="sr" for="fBrand">Label</label>
+      <select class="select" id="fBrand" data-brand></select>
+      <button class="btn btn--teal btn--sm" type="button" data-list-open>Order list <span data-list-count class="tool__count" style="position:static;transform:none;display:inline-grid">0</span></button>
+    </div>
+  </div>
+
+  <section class="section--tight" id="catalogue" aria-label="Styles" style="padding-top:34px;padding-bottom:140px">
+    <div class="wrap">
+      <div class="results"><p class="results__count" aria-live="polite" data-count></p><div class="pills" data-pills></div></div>
+      <div class="tgrid" data-grid></div>
+    </div>
+  </section>
+</div>
+
+<div class="listbar" data-listbar>
+  <span class="listbar__txt" data-listbar-txt></span>
+  <button class="btn btn--sm" type="button" data-list-open>View order list</button>
+</div>
+
+</main>
+
+<footer data-footer></footer>
+
+<script src="data.js?v=1"></script>
+<script src="site.js?v=1"></script>
+<script src="trade.js?v=1"></script>
+<script src="catalogue.js?v=1"></script>
+</body>
+</html>

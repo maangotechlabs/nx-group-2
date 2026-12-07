@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop | The Group NX</title>
+<meta name="description" content="Shop every label from The Group NX: shirting, tailoring, denim, knitwear and graphic tees.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Jost:wght@300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=13">
+<link rel="stylesheet" href="components.css?v=13">
+<link rel="stylesheet" href="shop.css?v=13">
+</head>
+<body class="shop-page">
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Utility bar -->
+<div class="utility">
+  <div class="utility__inner">
+    <p class="utility__note">Complimentary shipping on store orders above ₹1,499</p>
+    <nav class="utility__links" aria-label="Quick links">
+      <a href="#">Store locator</a>
+      <a href="#">Track order</a>
+      <a href="catalogue.html">Wholesale orders</a>
+    </nav>
+  </div>
+</div>
+
+<!-- Header -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a class="header__logo" href="retail.html" aria-label="The Group NX store home">
+      <img src="assets/logos/NX-2-no-bg.png" alt="NX Always Further">
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="shop.html?sort=new">New in</a>
+      <a href="shop.html">Shop all</a>
+      <a href="retail.html#trends">Trends</a>
+      <a href="retail.html#brands">Brands</a>
+      <a href="wholesale.html">Wholesale</a>
+    </nav>
+    <div class="header__tools">
+      <div class="switch" role="group" aria-label="Shopping as">
+        <a class="switch__opt is-on" href="retail.html">Shop</a>
+        <a class="switch__opt" href="wholesale.html">Business</a>
+      </div>
+      <button class="icon-btn" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
+      <a class="icon-btn" href="#" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.3-6 8-6s6.8 2 8 6"/></svg></a>
+      <a class="icon-btn bag" href="#" aria-label="Bag, 0 items"><svg viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="bag__count">0</span></a>
+      <button class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h12"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <nav aria-label="Mobile">
+    <a href="shop.html?sort=new">New in</a>
+    <a href="shop.html">Shop all</a>
+    <a href="retail.html#trends">Trends</a>
+    <a href="retail.html#brands">Brands</a>
+    <a href="wholesale.html">Wholesale</a>
+  </nav>
+  <div class="drawer__ctas">
+    <a class="btn btn--yellow" href="shop.html">Shop the catalogue</a>
+    <a class="btn btn--ghost-light" href="wholesale.html">Wholesale orders</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO: shop carousel (turns static when a filter is active) ============ -->
+<section class="hero hero--single hero--short" id="hero" aria-label="The store" data-carousel data-interval="6500">
+  <div class="hero__panel hero__panel--retail">
+    <div class="hero__slide" data-slide>
+      <img class="hero__img" id="shopHeroImg" src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=2000&q=80&auto=format&fit=crop" alt="">
+      <div class="hero__copy">
+        <p class="hero__kicker" id="shopKicker">The store</p>
+        <h1 class="hero__title" id="shopTitle"><span>Shop</span><span>every label</span></h1>
+        <p class="hero__text" id="shopText">Shirting, tailoring, denim, knitwear and graphic tees, all in one place. Filter by brand or category to find your fit.</p>
+      </div>
+    </div>
+    <div class="hero__slide" data-slide>
+      <img class="hero__img" src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=2000&q=80&auto=format&fit=crop" alt="A rust satin bomber jacket on a hanger">
+      <div class="hero__copy">
+        <p class="hero__kicker">Just landed</p>
+        <h2 class="hero__title"><span>New</span><span>this season</span></h2>
+        <p class="hero__text">The newest styles from every label, added this week.</p>
+        <div class="hero__ctas">
+        <a class="btn btn--yellow" href="shop.html?sort=new">Shop new in</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__slide" data-slide>
+      <img class="hero__img" src="https://images.unsplash.com/photo-1604176354204-9268737828e4?w=2000&q=80&auto=format&fit=crop" alt="Folded jeans in several washes">
+      <div class="hero__copy">
+        <p class="hero__kicker">Trend edit</p>
+        <h2 class="hero__title"><span>Washed</span><span>denim</span></h2>
+        <p class="hero__text">Light to dark washes in straight and relaxed cuts.</p>
+        <div class="hero__ctas">
+        <a class="btn btn--yellow" href="shop.html?trend=denim">Shop the denim edit</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero__slide" data-slide>
+      <img class="hero__img" src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=2000&q=80&auto=format&fit=crop" alt="Man in a black printed tee">
+      <div class="hero__copy">
+        <p class="hero__kicker">Trend edit</p>
+        <h2 class="hero__title"><span>Statement</span><span>graphics</span></h2>
+        <p class="hero__text">Heavy cotton tees with prints that do the talking.</p>
+        <div class="hero__ctas">
+        <a class="btn btn--yellow" href="shop.html?trend=graphic">Shop graphics</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a class="hero__trade" href="wholesale.html">
+    <span>Buying for a store?</span>
+    <b>Go to wholesale</b>
+  </a>
+
+  <div class="hero__foot">
+    <p>The Group NX <em>Shop every label</em></p>
+    <div data-carousel-controls></div>
+  </div>
+</section>
+
+<!-- ============ Catalogue ============ -->
+<section class="shop" id="shop">
+  <div class="toolbar">
+    <div class="wrap toolbar__inner">
+      <div class="filter" role="group" aria-label="Filter by category" id="catFilter"></div>
+      <div class="toolbar__right">
+        <label class="sr" for="brandSelect">Brand</label>
+        <select id="brandSelect" class="select"></select>
+        <label class="sr" for="sortSelect">Sort by</label>
+        <select id="sortSelect" class="select">
+          <option value="featured">Featured</option>
+          <option value="new">Newest first</option>
+          <option value="low">Price, low to high</option>
+          <option value="high">Price, high to low</option>
+        </select>
+        <p class="toolbar__count" id="resultCount" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="shop__active" id="shopActive" hidden></div>
+    <div class="rgrid" id="shopGrid"></div>
+    <div class="shop__empty" id="shopEmpty" hidden>
+      <p>Nothing matches these filters yet.</p>
+      <button class="btn btn--slate" type="button" id="resetFilters">Show every style</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="footer">
+  <div class="wrap footer__statement">
+    <div class="footer__lead">
+      <p class="footer__kicker">Always Further</p>
+      <p class="footer__line">Fashion keeps moving.<br><em>So do we.</em></p>
+    </div>
+    <nav class="footer__routes" aria-label="Where to next">
+      <a href="retail.html"><span>For you</span><b>Shop the store</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a href="wholesale.html"><span>For your business</span><b>Buy wholesale</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </nav>
+  </div>
+
+  <div class="wrap footer__grid">
+    <div class="footer__news">
+      <h3>Letters from the house</h3>
+      <p>New collections, early access and the occasional story from the studio. One email a month.</p>
+      <form class="news" onsubmit="event.preventDefault(); this.classList.add('is-done');">
+        <label class="sr" for="email">Email address</label>
+        <input id="email" type="email" placeholder="Your email address" required>
+        <button type="submit">Subscribe</button>
+        <p class="news__ok" role="status">Subscribed. Your first letter arrives next month.</p>
+      </form>
+    </div>
+    <nav class="footer__col" aria-label="Brands">
+      <h4>Brands</h4>
+      <a href="shop.html?brand=0">Lee Morgan</a><a href="shop.html?brand=1">Jeff Collins</a><a href="shop.html?brand=2">Elitov</a><a href="shop.html?brand=3">Country Morgan</a>
+      <a href="shop.html?brand=4">Zacoor</a><a href="shop.html?brand=5">Graphcore</a><a href="shop.html?brand=6">NX Oryx</a>
+    </nav>
+    <nav class="footer__col" aria-label="Shop">
+      <h4>Shop</h4>
+      <a href="shop.html?sort=new">New in</a><a href="shop.html?cat=Shirts">Shirts &amp; formals</a><a href="shop.html?cat=Denim">Denim</a><a href="shop.html?cat=T-shirts">Graphic tees</a><a href="#">Track order</a><a href="#">Returns</a>
+    </nav>
+    <nav class="footer__col" aria-label="Wholesale">
+      <h4>Wholesale</h4>
+      <a href="catalogue.html">Wholesale catalogue</a><a href="wholesale.html#sets">How bulk sets work</a><a href="wholesale.html#process">How ordering works</a><a href="wholesale.html#faq">Partner support</a>
+    </nav>
+    <nav class="footer__col" aria-label="Company">
+      <h4>Company</h4>
+      <a href="index.html#about">About the group</a><a href="#">Careers</a><a href="#">Store locator</a><a href="#">Contact</a>
+    </nav>
+  </div>
+
+  <div class="footer__word" aria-hidden="true">
+    <span>T</span><span>H</span><span>E</span><span class="gap"></span><span>G</span><span>R</span><span>O</span><span>U</span><span>P</span><span class="gap"></span><span class="nx">N</span><span class="nx x">X</span>
+  </div>
+
+  <div class="wrap footer__legal">
+    <p>© 2026 The Group NX. All rights reserved.</p>
+    <div class="footer__social">
+      <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></a>
+      <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg></a>
+      <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a>
+    </div>
+    <nav aria-label="Legal"><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Shipping</a></nav>
+  </div>
+</footer>
+
+<script src="data.js?v=13"></script>
+<script src="shared.js?v=13"></script>
+<script src="carousel.js?v=13"></script>
+<script src="store.js?v=13"></script>
+<script src="shop.js?v=13"></script>
+</body>
+</html>

@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Store | NX Always Further</title>
+<meta name="description" content="Shop menswear and womenswear from every NX label: new in, trend edits and shop by brand.">
+<meta name="theme-color" content="#0D252B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css?v=2">
+<link rel="stylesheet" href="store.css?v=1">
+</head>
+<body data-page="retail">
+<a class="skip" href="#main">Skip to content</a>
+<header data-header></header>
+
+<main id="main">
+
+<!-- ============ Hero carousel ============ -->
+<section class="chero" data-carousel data-interval="6500" aria-label="Featured in the store">
+  <div class="chero__slide" data-label="New in">
+    <div class="chero__bg"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=2000&q=80&auto=format&fit=crop" alt=""></div>
+    <div class="wrap chero__grid">
+      <div class="chero__copy">
+        <span class="eyebrow">New in this week</span>
+        <h1 class="chero__title"><span class="thin">Just off</span><span class="hl">the rails.</span></h1>
+        <p class="lead">Satin bombers, wrap dresses, raw denim and a long check coat. The newest pieces from every label, in one place.</p>
+        <div class="chero__ctas"><a class="btn" href="shop.html?sort=new">Shop new in <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn btn--ghost" href="#trends">See the trends</a></div>
+      </div>
+      <div class="chero__side glass spot" data-spot="EL-JK-320"></div>
+    </div>
+  </div>
+  <div class="chero__slide" data-label="Washed denim">
+    <div class="chero__bg"><img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=2000&q=80&auto=format&fit=crop" alt="" loading="lazy"></div>
+    <div class="wrap chero__grid">
+      <div class="chero__copy">
+        <span class="eyebrow">Trend edit · Country Morgan</span>
+        <h2 class="chero__title"><span class="thin">Washed denim,</span><span class="hl">every wash.</span></h2>
+        <p class="lead">Light wash to raw black, straight to boyfriend. Jeans that are broken in before they reach you.</p>
+        <div class="chero__ctas"><a class="btn" href="shop.html?trend=denim">Shop the denim edit <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn btn--ghost" href="shop.html?brand=3">Shop Country Morgan</a></div>
+      </div>
+      <div class="chero__side glass spot" data-spot="CM-DN-415"></div>
+    </div>
+  </div>
+  <div class="chero__slide" data-label="Occasion edit">
+    <div class="chero__bg"><img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=2000&q=80&auto=format&fit=crop" alt="" loading="lazy"></div>
+    <div class="wrap chero__grid">
+      <div class="chero__copy">
+        <span class="eyebrow">Trend edit · Women</span>
+        <h2 class="chero__title"><span class="thin">Dressed for</span><span class="hl">the occasion.</span></h2>
+        <p class="lead">Ruffles, florals and wrap dresses from Zacoor, with a pleated skirt from Elitov to pair them with.</p>
+        <div class="chero__ctas"><a class="btn" href="shop.html?trend=occasion">Shop the occasion edit <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn btn--ghost" href="shop.html?g=women">Shop women</a></div>
+      </div>
+      <div class="chero__side glass spot" data-spot="ZC-DR-625"></div>
+    </div>
+  </div>
+  <div class="chero__slide" data-label="Soft tailoring">
+    <div class="chero__bg"><img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=2000&q=80&auto=format&fit=crop" alt="" loading="lazy"></div>
+    <div class="wrap chero__grid">
+      <div class="chero__copy">
+        <span class="eyebrow">Trend edit · Men</span>
+        <h2 class="chero__title"><span class="thin">Tailoring,</span><span class="hl">without the tie.</span></h2>
+        <p class="lead">A travel blazer, a windowpane two-piece and trousers that sit right. From Jeff Collins and Lee Morgan.</p>
+        <div class="chero__ctas"><a class="btn" href="shop.html?trend=tailoring">Shop soft tailoring <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><a class="btn btn--ghost" href="shop.html?g=men">Shop men</a></div>
+      </div>
+      <div class="chero__side glass spot" data-spot="JC-BZ-210"></div>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" data-ribbon aria-label="Shop by label"></div>
+
+<!-- ============ Categories ============ -->
+<section class="section--tight light" aria-labelledby="catsTitle">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:34px">
+      <div><span class="eyebrow">Shop by category</span><h2 class="h-md" id="catsTitle">What are you looking for?</h2></div>
+      <a class="link" href="shop.html">Browse the full catalogue <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="cats" data-cats></div>
+  </div>
+</section>
+
+<!-- ============ Trends ============ -->
+<section class="section deep" id="trends">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow rv">Latest trends</span><h2 class="h-lg rv" style="--d:1">What everyone is <span class="hl">wearing now.</span></h2></div>
+      <p class="lead rv" style="--d:2">Four edits pulled from across the labels. Open one to shop every piece in it.</p>
+    </div>
+    <div class="trends" data-trends></div>
+  </div>
+</section>
+
+<!-- ============ New in ============ -->
+<section class="section light" id="new">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow rv">New in</span><h2 class="h-lg rv" style="--d:1">Fresh from <span class="hl">this week's delivery.</span></h2></div>
+      <div style="display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+        <a class="link" href="shop.html?sort=new">View all new in <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        <div class="rail-nav" data-rail-nav="newRail"><button type="button" data-dir="-1" aria-label="Scroll back"><svg viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></svg></button><button type="button" data-dir="1" aria-label="Scroll forward"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div>
+      </div>
+    </div>
+    <div class="rail" id="newRail" data-new></div>
+  </div>
+</section>
+
+<!-- ============ Men / Women ============ -->
+<section class="section--tight light" style="padding-top:0">
+  <div class="wrap mw">
+    <a class="mw__tile rv" href="shop.html?g=men"><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=1400&q=80&auto=format&fit=crop" alt="" loading="lazy"><div><h3><span>SHOP</span>Men</h3><span class="btn btn--sm">Shirts, denim, tailoring <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></div></a>
+    <a class="mw__tile rv" style="--d:1" href="shop.html?g=women"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1400&q=80&auto=format&fit=crop" alt="" loading="lazy"><div><h3><span>SHOP</span>Women</h3><span class="btn btn--sm">Dresses, tops, coats <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></span></div></a>
+  </div>
+</section>
+
+<!-- ============ Shop by brand ============ -->
+<section class="section light" id="brands" style="background:var(--mist-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow rv">Shop by brand</span><h2 class="h-lg rv" style="--d:1">Every label, <span class="hl">its own catalogue.</span></h2></div>
+      <a class="link" data-brand-all href="shop.html?brand=0">View all <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="btabs" role="tablist" aria-label="Brands" data-btabs></div>
+    <div class="bshop" role="tabpanel" data-bshop></div>
+  </div>
+</section>
+
+<!-- ============ Trade band ============ -->
+<section class="section--tight" style="background:var(--mist-2);padding-top:0">
+  <div class="wrap">
+    <div class="tband glass rv">
+      <div class="tband__art" aria-hidden="true"><img src="assets/img/wholesale-products.png" alt=""></div>
+      <div><span class="eyebrow">For store owners</span><h2 style="margin-top:14px">Run a boutique? <span class="hl">Stock these labels by the set.</span></h2><p>Full size runs in the shades you choose, sent to our trade desk on WhatsApp.</p></div>
+      <a class="btn" href="wholesale.html">Enquire Now <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer data-footer></footer>
+
+<script src="data.js?v=1"></script>
+<script src="site.js?v=1"></script>
+<script src="store.js?v=1"></script>
+<script src="retail.js?v=1"></script>
+</body>
+</html>

@@ -34,7 +34,7 @@
 
   const navs = {
     home: `${dd('men', 'Men')}${dd('women', 'Women')}<a href="index.html#about">About</a><a href="index.html#contact">Contact</a>`,
-    retail: `${dd('men', 'Men')}${dd('women', 'Women')}${brandMenu}<a href="retail.html#trends">Trends</a>`,
+    retail: `<a href="shop.html?sort=new">New in</a><a href="shop.html">Shop all</a>${brandMenu}<a href="retail.html#trends">Trends</a>`,
     trade: `<a href="wholesale.html#how"${page === 'wholesale' ? '' : ''}>How it works</a>${brandMenu}<a href="catalogue.html"${page === 'catalogue' ? ' aria-current="page"' : ''}>Catalogue</a><a href="wholesale.html#faq">FAQ</a>`,
   };
   const bagTool = side === 'trade'
@@ -63,7 +63,7 @@
 
     const drawerLinks = {
       home: [['Shop men', 'shop.html?g=men'], ['Shop women', 'shop.html?g=women'], ['About the house', 'index.html#about'], ['Our labels', 'index.html#brands'], ['Contact', 'index.html#contact']],
-      retail: [['Shop men', 'shop.html?g=men'], ['Shop women', 'shop.html?g=women'], ['New in', 'shop.html?sort=new'], ['Trends', 'retail.html#trends'], ['Shop by brand', 'retail.html#brands']],
+      retail: [['Shop all', 'shop.html'], ['New in', 'shop.html?sort=new'], ['Trends', 'retail.html#trends'], ['Shop by brand', 'retail.html#brands']],
       trade: [['How it works', 'wholesale.html#how'], ['Bulk catalogue', 'catalogue.html'], ['Labels', 'wholesale.html#brands'], ['FAQ', 'wholesale.html#faq'], ['Your order list', 'catalogue.html?list=open']],
     }[side];
     const drawer = document.createElement('div');
@@ -119,7 +119,7 @@
           <img src="assets/img/nx-mark.png" alt="NX">
           <p>The Group NX designs, makes and distributes menswear and womenswear labels from Kerala, for our own store and for retailers across India.</p>
         </div>
-        <div><h4>Shop</h4><ul><li><a href="shop.html?g=men">Men</a></li><li><a href="shop.html?g=women">Women</a></li><li><a href="shop.html?sort=new">New in</a></li><li><a href="retail.html#trends">Trends</a></li></ul></div>
+        <div><h4>Shop</h4><ul>${side === 'retail' ? '<li><a href="shop.html">Shop all</a></li>' : '<li><a href="shop.html?g=men">Men</a></li><li><a href="shop.html?g=women">Women</a></li>'}<li><a href="shop.html?sort=new">New in</a></li><li><a href="retail.html#trends">Trends</a></li></ul></div>
         <div><h4>Wholesale</h4><ul><li><a href="wholesale.html#how">How bulk orders work</a></li><li><a href="catalogue.html">Bulk catalogue</a></li><li><a href="wholesale.html#sets">Size sets</a></li><li><a href="wholesale.html#faq">Trade FAQ</a></li></ul></div>
         <div><h4>Labels</h4><ul>${brands.map((b, i) => `<li><a href="shop.html?brand=${i}">${b.name}</a></li>`).join('')}</ul></div>
       </div>
